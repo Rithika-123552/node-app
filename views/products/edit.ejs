@@ -1,0 +1,16 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+
+</head>
+<body>
+    <h1>Edit Product</h1>
+    <form action="/admin/products/edit/<%= product._id %>" method="POST">
+        <p><input type="text" name="name" placeholder="Product Name" value="<%= product.name %>"></p>
+        <p><input type="number" name="price" placeholder="Product Cost" value="<%= product.price %>"></p>
+        <p><input type="text" name="desc" placeholder="Product Description" value="<%= product.desc %>"></p>
+        <p><input type="text" name="imageUrl" placeholder="Image URL" value="<%= product.imageUrl %>"></p>
+        <button type="submit">Submit</button>
+    </form>
+</body>
+</html>

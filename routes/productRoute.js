@@ -1,0 +1,10 @@
+import express from 'express';
+import { showProducts, addProductForm, addProduct, deleteProduct, editProduct, updateProduct } from '../controllers/productController.js';
+const productRouter = express.Router();
+productRouter.get("/", showProducts);
+productRouter.get("/add", addProductForm);
+productRouter.post("/add", addProduct);
+productRouter.get("/delete/:id", deleteProduct);
+productRouter.get("/edit/:id", editProduct);
+productRouter.post("/edit/:id", updateProduct);
+export default productRouter;
